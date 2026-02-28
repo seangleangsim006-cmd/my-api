@@ -1,0 +1,94 @@
+{
+  "computer": [
+    {
+      "id": 1,
+      "name": "Gaming Laptop ASUS ROG",
+      "category": "Laptop",
+      "price": 1499.99,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1593642634315-48f5414c3ad9",
+      "description": "High performance gaming laptop with RTX graphics and 16GB RAM."
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard RGB",
+      "category": "Keyboard",
+      "price": 89.99,
+      "stock": 25,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+      "description": "RGB mechanical keyboard with blue switches."
+    },
+    {
+      "id": 3,
+      "name": "Wireless Gaming Mouse",
+      "category": "Mouse",
+      "price": 59.99,
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1587202372775-9891c1d3d2d5",
+      "description": "Ergonomic wireless mouse with adjustable DPI."
+    },
+    {
+      "id": 4,
+      "name": "27 Inch 4K Monitor",
+      "category": "Monitor",
+      "price": 399.99,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04",
+      "description": "Ultra HD 4K monitor with IPS display."
+    },
+    {
+      "id": 5,
+      "name": "1TB SSD NVMe",
+      "category": "Storage",
+      "price": 129.99,
+      "stock": 50,
+      "image": "https://images.unsplash.com/photo-1611078489935-0cb964de46d6",
+      "description": "High-speed NVMe SSD for gaming and professional use."
+    },
+    {
+      "id": 6,
+      "name": "Intel Core i7 Processor",
+      "category": "Processor",
+      "price": 329.99,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1587206668280-b7a6d5c7b4b6",
+      "description": "10-core processor for high performance computing."
+    },
+    {
+      "id": 7,
+      "name": "NVIDIA RTX 4070 GPU",
+      "category": "Graphics Card",
+      "price": 699.99,
+      "stock": 8,
+      "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704",
+      "description": "Powerful graphics card for gaming and rendering."
+    },
+    {
+      "id": 8,
+      "name": "16GB DDR4 RAM",
+      "category": "Memory",
+      "price": 79.99,
+      "stock": 60,
+      "image": "https://images.unsplash.com/photo-1587202372616-b43abea06c2a",
+      "description": "High-speed DDR4 RAM for multitasking."
+    },
+    {
+      "id": 9,
+      "name": "Gaming Headset RGB",
+      "category": "Accessories",
+      "price": 49.99,
+      "stock": 35,
+      "image": "https://images.unsplash.com/photo-1580894908361-967195033215",
+      "description": "Surround sound gaming headset with RGB lighting."
+    },
+    {
+      "id": 10,
+      "name": "Gaming Desktop PC",
+      "category": "Desktop",
+      "price": 1899.99,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1587202372775-9891c1d3d2d5",
+      "description": "High-end gaming desktop with RTX graphics and liquid cooling."
+    }
+  ]
+}
